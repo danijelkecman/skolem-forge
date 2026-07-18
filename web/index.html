@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skolem Synthesizer</title><link rel="stylesheet" href="styles.css"></head>
+  <body><main><h1>Skolem Function Synthesizer</h1><p>Find a bounded linear witness for ∀x [φ(x) → ∃y ψ(x,y)].</p>
+  <form id="synthesis-form"><label>Domain min <input name="min" type="number" value="-2"></label><label>Domain max <input name="max" type="number" value="2"></label><label>Coefficient bound <input name="coefficientBound" type="number" min="0" value="2"></label><label>Constant bound <input name="constantBound" type="number" min="0" value="2"></label><label>Precondition JSON <textarea name="precondition">[{"left":{"x":1},"op":">=","right":{"constant":0}}]</textarea></label><label>Postcondition JSON <textarea name="postcondition">[{"left":{"y":1},"op":"=","right":{"x":1,"constant":1}}]</textarea></label><button>Synthesize f</button></form><pre id="result" aria-live="polite"></pre></main><script type="module" src="../dist/web/app.js"></script></body>
+</html>

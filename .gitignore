@@ -1,0 +1,13 @@
+# Node.js dependencies and build output
+node_modules/
+dist/
+
+# Lean build artifacts
+.lake/
+*.olean
+*.ilean
+
+# Local editor and operating-system files
+.DS_Store
+.vscode/
+*.swp
